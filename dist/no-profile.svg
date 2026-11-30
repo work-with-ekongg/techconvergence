@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title description">
-  <title id="title">No profile image</title>
-  <desc id="description">Default placeholder for a speaker profile</desc>
-  <rect width="400" height="400" fill="#d5d3cb"/>
-  <circle cx="200" cy="155" r="68" fill="#aaa9a2"/>
-  <path d="M85 360c12-78 57-118 115-118s103 40 115 118" fill="#aaa9a2"/>
-</svg>
