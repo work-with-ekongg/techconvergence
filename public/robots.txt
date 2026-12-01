@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://techconvergence2027.com.ng/sitemap.xml
